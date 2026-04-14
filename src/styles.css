@@ -1,0 +1,458 @@
+@import "tailwindcss";
+@import "@phosphor-icons/web/duotone";
+
+/* ============================================================
+   Paleta cruda (OKLCH) — disponible en ambos temas como referencia
+   Tema claro usa: baltic-blue, cerulean, yale-blue, sky-blue, alabaster-grey
+   Tema oscuro usa: space-indigo, french-blue, smart-blue, white-smoke, graphite
+   ============================================================ */
+
+:root {
+  /* Tema claro */
+  --color-baltic-blue-50: oklch(96.06% 0.011 243.65);
+  --color-baltic-blue-100: oklch(92.03% 0.023 241.89);
+  --color-baltic-blue-200: oklch(84.06% 0.045 242.06);
+  --color-baltic-blue-300: oklch(76.25% 0.069 241.37);
+  --color-baltic-blue-400: oklch(68.32% 0.091 242.60);
+  --color-baltic-blue-500: oklch(60.54% 0.114 244.64);
+  --color-baltic-blue-600: oklch(51.63% 0.094 244.20);
+  --color-baltic-blue-700: oklch(42.33% 0.075 243.81);
+  --color-baltic-blue-800: oklch(32.20% 0.054 244.57);
+  --color-baltic-blue-900: oklch(21.51% 0.032 244.14);
+  --color-baltic-blue-950: oklch(18.13% 0.022 243.49);
+
+  --color-cerulean-50: oklch(96.23% 0.010 228.89);
+  --color-cerulean-100: oklch(92.27% 0.021 236.77);
+  --color-cerulean-200: oklch(84.75% 0.041 234.30);
+  --color-cerulean-300: oklch(76.97% 0.062 235.96);
+  --color-cerulean-400: oklch(69.24% 0.084 237.50);
+  --color-cerulean-500: oklch(61.89% 0.103 238.72);
+  --color-cerulean-600: oklch(52.57% 0.086 239.16);
+  --color-cerulean-700: oklch(43.06% 0.068 238.43);
+  --color-cerulean-800: oklch(33.01% 0.048 237.02);
+  --color-cerulean-900: oklch(21.82% 0.029 239.12);
+  --color-cerulean-950: oklch(18.38% 0.020 233.21);
+
+  --color-alabaster-grey-50: oklch(96.28% 0.003 128.49);
+  --color-alabaster-grey-100: oklch(92.81% 0.007 124.45);
+  --color-alabaster-grey-200: oklch(85.22% 0.012 128.61);
+  --color-alabaster-grey-300: oklch(77.73% 0.019 127.21);
+  --color-alabaster-grey-400: oklch(69.79% 0.025 128.86);
+  --color-alabaster-grey-500: oklch(61.91% 0.033 128.15);
+  --color-alabaster-grey-600: oklch(52.65% 0.026 129.03);
+  --color-alabaster-grey-700: oklch(43.27% 0.022 127.56);
+  --color-alabaster-grey-800: oklch(33.02% 0.015 128.97);
+  --color-alabaster-grey-900: oklch(22.24% 0.010 125);
+  --color-alabaster-grey-950: oklch(18.44% 0.006 122.04);
+
+  --color-yale-blue-50: oklch(96.14% 0.013 233.74);
+  --color-yale-blue-100: oklch(92.56% 0.026 231.63);
+  --color-yale-blue-200: oklch(84.95% 0.052 234.10);
+  --color-yale-blue-300: oklch(77.65% 0.078 234.42);
+  --color-yale-blue-400: oklch(70.57% 0.102 235.69);
+  --color-yale-blue-500: oklch(63.60% 0.123 238.99);
+  --color-yale-blue-600: oklch(54.26% 0.103 238.23);
+  --color-yale-blue-700: oklch(44.25% 0.082 238.17);
+  --color-yale-blue-800: oklch(33.64% 0.059 238.16);
+  --color-yale-blue-900: oklch(22.43% 0.034 235.07);
+  --color-yale-blue-950: oklch(18.72% 0.026 234.90);
+
+  --color-sky-blue-50: oklch(96.65% 0.011 217.54);
+  --color-sky-blue-100: oklch(93.24% 0.024 216.74);
+  --color-sky-blue-200: oklch(86.33% 0.047 219.06);
+  --color-sky-blue-300: oklch(79.75% 0.067 218.19);
+  --color-sky-blue-400: oklch(73.10% 0.087 220.16);
+  --color-sky-blue-500: oklch(66.95% 0.103 221.78);
+  --color-sky-blue-600: oklch(56.81% 0.086 221.94);
+  --color-sky-blue-700: oklch(46.47% 0.068 220.67);
+  --color-sky-blue-800: oklch(35.24% 0.050 221.95);
+  --color-sky-blue-900: oklch(23.34% 0.029 218.83);
+  --color-sky-blue-950: oklch(19.39% 0.021 218.17);
+
+  /* Tema oscuro */
+  --color-space-indigo-50: oklch(95.24% 0.012 271.28);
+  --color-space-indigo-100: oklch(90.28% 0.028 274.64);
+  --color-space-indigo-200: oklch(80.60% 0.057 272.72);
+  --color-space-indigo-300: oklch(70.59% 0.089 272.29);
+  --color-space-indigo-400: oklch(60.72% 0.121 270.55);
+  --color-space-indigo-500: oklch(50.81% 0.157 268.68);
+  --color-space-indigo-600: oklch(43.55% 0.130 268.66);
+  --color-space-indigo-700: oklch(35.76% 0.103 269.21);
+  --color-space-indigo-800: oklch(27.77% 0.073 269.34);
+  --color-space-indigo-900: oklch(18.92% 0.041 271.39);
+  --color-space-indigo-950: oklch(16.31% 0.030 270.59);
+
+  --color-french-blue-50: oklch(95.23% 0.015 269.98);
+  --color-french-blue-100: oklch(90.59% 0.029 266.36);
+  --color-french-blue-200: oklch(80.87% 0.061 267.35);
+  --color-french-blue-300: oklch(71.28% 0.094 266.29);
+  --color-french-blue-400: oklch(61.73% 0.129 265.17);
+  --color-french-blue-500: oklch(52.28% 0.166 264.23);
+  --color-french-blue-600: oklch(44.81% 0.138 264.06);
+  --color-french-blue-700: oklch(36.79% 0.109 264.33);
+  --color-french-blue-800: oklch(28.32% 0.078 264.89);
+  --color-french-blue-900: oklch(19.47% 0.043 264.49);
+  --color-french-blue-950: oklch(16.59% 0.031 265.24);
+
+  --color-smart-blue-50: oklch(95.53% 0.008 271.33);
+  --color-smart-blue-100: oklch(91.25% 0.017 267.78);
+  --color-smart-blue-200: oklch(82.17% 0.035 270.97);
+  --color-smart-blue-300: oklch(73.06% 0.054 269.46);
+  --color-smart-blue-400: oklch(63.77% 0.075 268.36);
+  --color-smart-blue-500: oklch(54.12% 0.098 268.39);
+  --color-smart-blue-600: oklch(46.40% 0.082 267.56);
+  --color-smart-blue-700: oklch(38.11% 0.064 268.17);
+  --color-smart-blue-800: oklch(29.34% 0.045 269.40);
+  --color-smart-blue-900: oklch(20.12% 0.025 266.71);
+  --color-smart-blue-950: oklch(16.99% 0.020 270.01);
+
+  --color-graphite-50: oklch(96.24% 0.003 48.72);
+  --color-graphite-100: oklch(92.37% 0.004 56.37);
+  --color-graphite-200: oklch(84.58% 0.009 56.29);
+  --color-graphite-300: oklch(76.82% 0.013 63.87);
+  --color-graphite-400: oklch(68.65% 0.018 61.83);
+  --color-graphite-500: oklch(60.26% 0.024 60.50);
+  --color-graphite-600: oklch(51.43% 0.020 61.67);
+  --color-graphite-700: oklch(42.22% 0.016 63.60);
+  --color-graphite-800: oklch(32.21% 0.011 55.96);
+  --color-graphite-900: oklch(21.61% 0.006 56.04);
+  --color-graphite-950: oklch(18.38% 0.005 67.50);
+
+  --color-white-smoke-50: oklch(96.02% 0.003 325.60);
+  --color-white-smoke-100: oklch(92.12% 0.009 325.65);
+  --color-white-smoke-200: oklch(84.07% 0.018 325.73);
+  --color-white-smoke-300: oklch(75.93% 0.023 325.80);
+  --color-white-smoke-400: oklch(67.50% 0.033 325.94);
+  --color-white-smoke-500: oklch(58.84% 0.044 326.12);
+  --color-white-smoke-600: oklch(50.22% 0.036 326.10);
+  --color-white-smoke-700: oklch(41.22% 0.027 326.06);
+  --color-white-smoke-800: oklch(31.61% 0.022 326.09);
+  --color-white-smoke-900: oklch(21.27% 0.012 326);
+  --color-white-smoke-950: oklch(17.80% 0.008 325.90);
+}
+
+@theme {
+  /* Radios */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-pill: 9999px;
+
+  /* Tipografía — body >= 16px, jerarquía más amplia */
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --text-2xs: 12px;
+  --text-xs: 13px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+  --text-3xl: 36px;
+  --text-display: 48px;
+  --text-hero: 60px;
+
+  /* Espaciados */
+  --spacing-app: 24px;
+  --sidebar-w: 88px;
+  --icon-size: 2em;
+
+  /* Sombras */
+  --color-shadow-sm: var(--shadow-sm);
+  --color-shadow-md: var(--shadow-md);
+  --color-shadow-lg: var(--shadow-lg);
+
+  /* Colores semánticos (enlazados a --bg-*, --fg-*, etc.) */
+  --color-bg-app: var(--bg-app);
+  --color-bg-surface: var(--bg-surface);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-bg-sunken: var(--bg-sunken);
+  --color-bg-popover: var(--bg-popover);
+  --color-bg-overlay: var(--bg-overlay);
+  --color-bg-sidebar: var(--bg-sidebar);
+  --color-bg-input: var(--bg-input);
+  --color-bg-hover: var(--bg-hover);
+
+  --color-fg-primary: var(--fg-primary);
+  --color-fg-secondary: var(--fg-secondary);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-subtle: var(--fg-subtle);
+  --color-fg-onbrand: var(--fg-onbrand);
+  --color-fg-ondanger: var(--fg-ondanger);
+
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-border-focus: var(--border-focus);
+
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-brand-active: var(--brand-active);
+  --color-brand-soft: var(--brand-soft);
+
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+
+  --color-danger: var(--danger);
+  --color-danger-hover: var(--danger-hover);
+  --color-danger-soft: var(--danger-soft);
+
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+
+  --color-estado-borrador: var(--estado-borrador);
+  --color-estado-borrador-bg: var(--estado-borrador-bg);
+  --color-estado-pendiente: var(--estado-pendiente);
+  --color-estado-pendiente-bg: var(--estado-pendiente-bg);
+  --color-estado-pagada: var(--estado-pagada);
+  --color-estado-pagada-bg: var(--estado-pagada-bg);
+}
+
+/* ============================================================
+   Tema CLARO — baltic-blue (brand) + alabaster-grey (neutrales)
+   acentos: cerulean, yale-blue, sky-blue
+   ============================================================ */
+:root,
+:root[data-tema="claro"] {
+  color-scheme: light;
+
+  --bg-app: var(--color-alabaster-grey-50);
+  --bg-surface: #ffffff;
+  --bg-elevated: var(--color-alabaster-grey-100);
+  --bg-sunken: var(--color-alabaster-grey-100);
+  --bg-popover: #ffffff;
+  --bg-overlay: oklch(18.44% 0.006 122.04 / 0.45);
+  --bg-sidebar: #ffffff;
+  --bg-input: #ffffff;
+  --bg-hover: var(--color-alabaster-grey-100);
+
+  --fg-primary: var(--color-alabaster-grey-950);
+  --fg-secondary: var(--color-alabaster-grey-800);
+  --fg-muted: var(--color-alabaster-grey-600);
+  --fg-subtle: var(--color-alabaster-grey-400);
+  --fg-onbrand: var(--color-alabaster-grey-50);
+  --fg-ondanger: #ffffff;
+
+  --border: var(--color-alabaster-grey-200);
+  --border-strong: var(--color-alabaster-grey-300);
+  --border-focus: var(--color-baltic-blue-500);
+
+  --brand: var(--color-baltic-blue-600);
+  --brand-hover: var(--color-baltic-blue-700);
+  --brand-active: var(--color-baltic-blue-800);
+  --brand-soft: var(--color-baltic-blue-100);
+
+  --accent: var(--color-cerulean-600);
+  --accent-soft: var(--color-cerulean-100);
+
+  /* Semánticos — derivados de la paleta */
+  --danger: oklch(54% 0.20 27);
+  --danger-hover: oklch(46% 0.20 27);
+  --danger-soft: oklch(95% 0.04 27);
+  --success: oklch(56% 0.16 155);
+  --success-soft: oklch(94% 0.04 155);
+  --warning: var(--color-yale-blue-600);
+  --warning-soft: var(--color-yale-blue-100);
+
+  --estado-borrador: var(--color-alabaster-grey-700);
+  --estado-borrador-bg: var(--color-alabaster-grey-100);
+  --estado-pendiente: var(--color-yale-blue-700);
+  --estado-pendiente-bg: var(--color-yale-blue-100);
+  --estado-pagada: var(--color-sky-blue-700);
+  --estado-pagada-bg: var(--color-sky-blue-100);
+
+  --shadow-sm: 0 1px 2px oklch(18% 0 0 / 0.04);
+  --shadow-md: 0 2px 6px oklch(18% 0 0 / 0.06), 0 1px 2px oklch(18% 0 0 / 0.04);
+  --shadow-lg: 0 12px 28px -10px oklch(18% 0 0 / 0.14), 0 4px 10px -4px oklch(18% 0 0 / 0.06);
+}
+
+/* ============================================================
+   Tema OSCURO — space-indigo (bg) + french-blue (brand) + white-smoke (fg) + graphite (neutrales) + smart-blue (acento)
+   ============================================================ */
+:root[data-tema="oscuro"] {
+  color-scheme: dark;
+
+  --bg-app: var(--color-space-indigo-950);
+  --bg-surface: var(--color-space-indigo-900);
+  --bg-elevated: var(--color-space-indigo-800);
+  --bg-sunken: var(--color-space-indigo-950);
+  --bg-popover: var(--color-space-indigo-800);
+  --bg-overlay: oklch(10% 0.03 270 / 0.7);
+  --bg-sidebar: var(--color-space-indigo-900);
+  --bg-input: var(--color-space-indigo-900);
+  --bg-hover: var(--color-space-indigo-800);
+
+  --fg-primary: var(--color-white-smoke-50);
+  --fg-secondary: var(--color-white-smoke-200);
+  --fg-muted: var(--color-white-smoke-500);
+  --fg-subtle: var(--color-white-smoke-700);
+  --fg-onbrand: var(--color-white-smoke-50);
+  --fg-ondanger: #ffffff;
+
+  --border: var(--color-space-indigo-800);
+  --border-strong: var(--color-space-indigo-700);
+  --border-focus: var(--color-french-blue-400);
+
+  --brand: var(--color-french-blue-500);
+  --brand-hover: var(--color-french-blue-400);
+  --brand-active: var(--color-french-blue-300);
+  --brand-soft: var(--color-french-blue-900);
+
+  --accent: var(--color-smart-blue-400);
+  --accent-soft: var(--color-smart-blue-900);
+
+  --danger: oklch(68% 0.18 27);
+  --danger-hover: oklch(75% 0.16 27);
+  --danger-soft: oklch(28% 0.08 27);
+  --success: oklch(70% 0.16 155);
+  --success-soft: oklch(28% 0.08 155);
+  --warning: var(--color-smart-blue-400);
+  --warning-soft: var(--color-smart-blue-900);
+
+  --estado-borrador: var(--color-graphite-300);
+  --estado-borrador-bg: var(--color-graphite-900);
+  --estado-pendiente: var(--color-smart-blue-300);
+  --estado-pendiente-bg: var(--color-smart-blue-900);
+  --estado-pagada: var(--color-french-blue-300);
+  --estado-pagada-bg: var(--color-french-blue-900);
+
+  --shadow-sm: 0 1px 2px oklch(0% 0 0 / 0.4);
+  --shadow-md: 0 2px 8px oklch(0% 0 0 / 0.5);
+  --shadow-lg: 0 18px 36px -12px oklch(0% 0 0 / 0.7), 0 6px 14px -4px oklch(0% 0 0 / 0.45);
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  background: var(--bg-app);
+  color: var(--fg-primary);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: var(--text-base);
+  color: var(--fg-primary);
+  background: var(--bg-input);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--fg-subtle);
+}
+
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 256 256' fill='currentColor'%3e%3cpath d='M213.66 101.66l-80 80a8 8 0 0 1-11.32 0l-80-80a8 8 0 0 1 11.32-11.32L128 164.69l74.34-74.35a8 8 0 0 1 11.32 11.32Z'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 40px;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.6;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: var(--radius-pill);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+* {
+  scrollbar-color: var(--border-strong) transparent;
+  scrollbar-width: thin;
+}
+
+/* Iconos Phosphor — x2 respecto al tamaño anterior */
+[class^="ph-"],
+[class*=" ph-"] {
+  font-size: var(--icon-size);
+  line-height: 1;
+  vertical-align: -0.2em;
+  color: inherit;
+}
+
+/* View Transitions */
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 0.22s;
+    animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  ::view-transition-old(root) {
+    animation-name: fade-out;
+  }
+  ::view-transition-new(root) {
+    animation-name: fade-in-up;
+  }
+}
+@keyframes fade-out {
+  to { opacity: 0; transform: translateY(-4px); }
+}
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes skeleton-pulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+.skeleton {
+  background: var(--bg-elevated);
+  border-radius: var(--radius-md);
+  animation: skeleton-pulse 1.4s ease-in-out infinite;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  aside,
+  .no-print,
+  .no-print * {
+    display: none !important;
+  }
+  main {
+    padding: 0 !important;
+  }
+  article {
+    border: none !important;
+    box-shadow: none !important;
+    page-break-inside: avoid;
+  }
+}
